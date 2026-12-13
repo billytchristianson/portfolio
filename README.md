@@ -9,7 +9,7 @@ Product manager. I turn messy, real-world operations into software people actual
 ## Featured product work
 
 ### [Plai: playground layouts in minutes, not days →](case-studies/plai.md)
-<a href="case-studies/plai.md"><img src="images/plai/plai-banner.png" width="480" alt="Plai: design playground layouts in minutes"></a>
+<a href="case-studies/plai.md"><img src="images/plai/editor-2d.png" width="640" alt="The Plai editor flagging overlapping safety zones"></a>
 
 A SaaS design tool for playground installation companies. Sales reps build a layout with the customer, show it in 3D and hand a ready-to-finish DXF to the CAD team. It was built to cut a **2 to 3 day wait** out of the sales cycle. It includes a safety compliance engine that checks layouts against U.S. playground standards and explains its reasoning.
 
