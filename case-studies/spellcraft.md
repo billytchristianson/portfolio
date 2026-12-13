@@ -1,13 +1,13 @@
 # Spellcraft: a Game Boy-style creature battler
 
-**What it is:** a browser game in the style of a classic handheld. You're a young wizard with a familiar beast. Beasts fight turn-based battles, and you step in with spells through a quick mind-game duel.
-**My role:** designer and producer of a solo side project, built with AI coding agents.
-**Status:** Chapter One is playable start to finish: village, route, academy and a boss fight. It runs in the browser with no install.
+- **What it is:** a browser game in the style of a classic handheld. You're a young wizard with a familiar beast. Beasts fight turn-based battles, and you step in with spells through a quick mind-game duel.
+- **My role:** designer and producer of a solo side project, built with AI coding agents.
+- **Status:** Chapter One is playable start to finish: village, route, academy and a boss fight. It runs in the browser with no install.
 
 <p>
-  <img src="../images/spellcraft/route.png" width="32%" alt="Overworld: the route out of the village">
-  <img src="../images/spellcraft/trainer.png" width="32%" alt="A trainer challenges the player">
-  <img src="../images/spellcraft/battle.png" width="32%" alt="Battle screen with Focus meter and Spell option">
+  <img src="../images/spellcraft/route.png" width="30%" alt="Overworld: the route out of the village">
+  <img src="../images/spellcraft/trainer.png" width="30%" alt="A trainer challenges the player">
+  <img src="../images/spellcraft/battle.png" width="30%" alt="Battle screen with Focus meter and Spell option">
 </p>
 
 ## Why it's here

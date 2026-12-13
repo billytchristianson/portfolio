@@ -1,11 +1,11 @@
-![Plai: design playground layouts in minutes](../images/plai/plai-banner.png)
+<img src="../images/plai/plai-banner.png" width="480" alt="Plai: design playground layouts in minutes">
 
 # Plai: playground layouts in minutes, not days
 
-**What it is:** a browser-based SaaS tool that lets playground sales reps design a layout with a customer, preview it in 3D, and hand a clean file to the CAD team.
-**My role:** founder and product manager: discovery, scope, pricing, UX and every release. I built it with AI coding agents as the engineering team.
-**Timeline:** started Dec 2025. 22 tagged releases from Mar to Jun 2026 (v0.1 to v0.16), 166 commits.
-**Status:** the MVP works end to end. It was paused before launch, and the code is private (a walkthrough is available on request).
+- **What it is:** a browser-based SaaS tool that lets playground sales reps design a layout with a customer, preview it in 3D, and hand a clean file to the CAD team.
+- **My role:** founder and product manager: discovery, scope, pricing, UX and every release. I built it with AI coding agents as the engineering team.
+- **Timeline:** started Dec 2025. 22 tagged releases from Mar to Jun 2026 (v0.1 to v0.16), 166 commits.
+- **Status:** the MVP works end to end. It was paused before launch, and the code is private (a walkthrough is available on request).
 
 ---
 

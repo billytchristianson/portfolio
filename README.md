@@ -9,15 +9,17 @@ Product manager. I turn messy, real-world operations into software people actual
 ## Featured product work
 
 ### [Plai: playground layouts in minutes, not days →](case-studies/plai.md)
-[![Plai](images/plai/plai-banner.png)](case-studies/plai.md)
+<a href="case-studies/plai.md"><img src="images/plai/plai-banner.png" width="480" alt="Plai: design playground layouts in minutes"></a>
 
 A SaaS design tool for playground installation companies. Sales reps build a layout with the customer, show it in 3D and hand a ready-to-finish DXF to the CAD team. It was built to cut a **2 to 3 day wait** out of the sales cycle. It includes a safety compliance engine that checks layouts against U.S. playground standards and explains its reasoning.
+
 *Founder and PM · 22 tagged releases in 3 months · React, Three.js, FastAPI, PostgreSQL, Stripe*
 
 ### [Spellcraft: a Game Boy-style creature battler →](case-studies/spellcraft.md)
 <a href="case-studies/spellcraft.md"><img src="images/spellcraft/battle.png" width="320" alt="Spellcraft battle screen"></a>
 
 A browser game with one new mechanic (a rock-paper-scissors spell duel with readable "tells"), tuned with a battle simulator so no required fight is unwinnable.
+
 *Designer and producer · TypeScript, custom Canvas engine*
 
 ---
